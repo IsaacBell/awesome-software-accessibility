@@ -23,6 +23,7 @@
 - [Pa11y](https://pa11y.org/) - Automated accessibility testing for continuous integration, with a dashboard for trend tracking.
 - [WAVE](https://wave.webaim.org/) - Web accessibility evaluation tool that identifies errors and contrast issues directly in the browser.
 - [Accessibility Insights](https://accessibilityinsights.io/) - Microsoft's free tooling for finding and fixing accessibility issues.
+- [SpokesX Caption & SRT/VTT Pacing Checker](https://www.spokesx.com/tools/short-form-video-caption-pacing-checker) - Free browser-only HTML5 WebVTT (.vtt) and SubRip (.srt) caption readability validator checking CPL line overflow, CPS reading speed tiers, 0.8s-4.5s dwell duration, 9:16 mobile safe-zone width, and numeric/disclosure flags without uploading files.
 
 ## Text-to-Speech & Voice Readers
 
